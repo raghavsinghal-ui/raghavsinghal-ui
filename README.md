@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Raghav
 
-<!--
-**raghavsinghal-ui/raghavsinghal-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science student focused on Backend Development and Data Structures & Algorithms.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Currently strengthening problem-solving skills through structured DSA practice  
+- Learning backend development with Node.js, Express and MongoDB  
+- Interested in understanding system design fundamentals  
+- Building projects with clean architecture and proper folder structure  
+
+---
+
+## Tech Stack
+
+### Languages
+- C++
+- JavaScript
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+- JWT Authentication
+
+### Tools
+- Git
+- GitHub
+- Postman
+
+---
+
+## Current Focus
+
+- Solving DSA problems consistently  
+- Building production-style backend APIs  
+- Improving code structure and scalability  
+
+---
+
+## Goal
+
+To become internship-ready by mastering backend fundamentals and strong problem-solving patterns.
